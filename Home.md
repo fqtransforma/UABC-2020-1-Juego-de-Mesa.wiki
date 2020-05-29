@@ -1,11 +1,13 @@
-BIENVENIDO al repositorio UABC-2020-1-Juego-de-Mesa wiki!
+# BIENVENIDO al repositorio      UABC-2020-1-Juego-de-Mesa wiki!
 
-         **UNIVERSIDAD AUTÓNOMA DE BAJA CALIFORNIA**
-**F**acultad de **C**iencias **Q**uimicas e**I**ngenieria 
-              INGENIERIA EN COMPUTACIÓN 
-  En colaboración con Fundación Transforma Presenta:
+## **UNIVERSIDAD AUTÓNOMA DE BAJA CALIFORNIA**
+
+  ###      Facultad de Ciencias Quimicas e Ingenieria
  
-        ** RECOPILACIÓN DE JUEGOS ECOLÓGICOS**
+   ###           INGENIERIA EN COMPUTACIÓN 
+  En colaboración con Fundación queTransforma Presenta:
+
+### RECOPILACIÓN DE JUEGOS ECOLÓGICOS
 
 Dentro de este repositorio encontrarás una recopilación de los siguientes juegos:
 
