@@ -24,3 +24,12 @@ Botón de tarjeta: Cada clic que haga el usuario mostrara un reto diferente el c
 ![](https://user-images.githubusercontent.com/54569464/83691058-9b7c7300-a5a6-11ea-961e-ad8dbc39d8be.png)
 
 ![](https://user-images.githubusercontent.com/54569464/83691988-ff536b80-a5a7-11ea-8b0f-b130c7e766a4.png)
+
+## Funcionalidad de codigo  
+Este submenu consta de 6 clases las cuales son:
+* GBUTTON: Esta clase es extendida de JButton  
+* HOME  
+* IMAGETOOL 
+* POPUP
+* VECTOR2
+* WINDOWSAPP
