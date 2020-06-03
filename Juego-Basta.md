@@ -1,0 +1,3 @@
+# Basta 
+## Objetivo del juego.
+Se juega como el juego normal de “Basta”,donde una de las tarjetas indicara el tema del cual los niños tienen que escribir la mayor cantidad de palabras posibles y otra tarjeta indicara la letra del abecedario de las cuales iniciaran el listado.
