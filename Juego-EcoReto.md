@@ -18,8 +18,8 @@ Este submenú consta de tres 4 botones:
 
 Cuando se inicia el juego obtendremos un nuevo entorno en la interfaz donde este solo constara de dos botones:
 
-Botón de regresar: Se saldrá del juego y mostrará el submenú de Eco Reto.  
-Botón de tarjeta: Cada clic que haga el usuario mostrara un reto diferente el cual tendrá que cumplir 
+-Botón de regresar: Se saldrá del juego y mostrará el submenú de Eco Reto.  
+-Botón de tarjeta: Cada clic que haga el usuario mostrara un reto diferente el cual tendrá que cumplir 
 
 
 ![](https://user-images.githubusercontent.com/54569464/83691058-9b7c7300-a5a6-11ea-961e-ad8dbc39d8be.png)
