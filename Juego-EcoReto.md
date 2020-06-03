@@ -7,12 +7,9 @@ El submenú se desplegará cuando la flecha de la ruleta indique el icono de Eco
   
 Este submenú consta de tres 4 botones:
   
--Botón de ayuda: Mostrara un mensaje donde te ayudara con cualquier duda que surja durante la navegación del juego. 
-     
--Botón de spam: Mostrara las redes sociales de la campaña la cual va dirigido este juego.
-       
--Botón de cerrar: Se cerrará el submenú de Eco Reto y mostrará nuevamente la ruleta.
-      
+-Botón de ayuda: Mostrara un mensaje donde te ayudara con cualquier duda que surja durante la navegación del juego.    
+-Botón de spam: Mostrara las redes sociales de la campaña la cual va dirigido este juego.      
+-Botón de cerrar: Se cerrará el submenú de Eco Reto y mostrará nuevamente la ruleta.     
 -Botón de juego: Iniciara el juego con cambio de fondo y botones.
        
 
