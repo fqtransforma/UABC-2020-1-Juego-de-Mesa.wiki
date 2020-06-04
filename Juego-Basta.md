@@ -5,6 +5,7 @@ Se juega como el juego normal de “Basta” ,donde una de las tarjetas indicara
 
 ## Menu de Botones
 el juego consta de 7 botones los cuales son:
+
 -Sacar Carta.   
 -Sacar Letra.      
 -Iniciar.     
