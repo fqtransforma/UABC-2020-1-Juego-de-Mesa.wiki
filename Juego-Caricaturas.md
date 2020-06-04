@@ -11,11 +11,12 @@ con la deberá mencionar Objetos con las características indicadas por la tarje
 -Regresar.
 
 ## Funcionalidad de código  
-Este submenú consta de 6 clases las cuales son:
-  
-* Caricaturas: Esta clase contiene las características de la tarjeta("tamaño,descripción,etc.").
-    
-* juego: Esta clase es extendida de JFrame es la clase principal de caricaturas, esta clase manda a llamar "Caricaturas", genera un numero aleatorio del 0 al 8 , en via el nuemro como parametro a "caricaturas" y despliega la tajeta dependiendo el numero.
+Este submenú consta de  clases las cuales son:
+* clases individuales: Estas clase contiene las características de la carta("tamaño,descripción,etc.").
+
+* Tarjetas: esta clase contiene el menu de las cartas generada.
+ 
+* juego: Esta clase es extendida de JFrame es la clase principal de caricaturas, esta clase manda a llamar "tarjetas", genera un numero aleatorio del 0 al 8 , en via el nuemro como parametro a "tarjetas" y despliega la carta dependiendo el numero.
 
    
 
