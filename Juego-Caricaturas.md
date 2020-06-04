@@ -9,7 +9,6 @@ El sub-menu mostrara la ruleta la cual deberá girar y al seleccionar ""caricatu
   
 ## Menú de Botones
 -9 botones los cuales al azar desplegara una tarjeta con las indicaciones a seguir.
-
 -Regresar.
   
 
