@@ -25,4 +25,6 @@ El juego consta de una sola clase:
   
 * Juego basta:En esta clase se desarrolla todas las funcionalidades del juego desde la interfaz gráfica, hasta las reglas que contiene la misma clase, contamos con 10 JPANEL que contienen los botones que en su nombre indica la ubicacion de cada uno de ellos, el tiempo, y otros objetos que se observan en la interfaz.  
 Las acciones son mediante ActionPerformed donde se invocan distintos metodos principales:  
-** Regresar:
+-Regresar: Solo se utiliza un dispose que limpia la venta y manda a llamar el runner de la ruleta para que el usuario siga jugando.  
+-Salir: Finaliza la ejecución de la máquina virtual Java con System.exit
+-Ayuda: 
