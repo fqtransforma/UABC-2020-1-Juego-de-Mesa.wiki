@@ -6,6 +6,14 @@ Se juega como el juego normal de “Basta” ,donde una de las tarjetas indicara
 El sub-menu mostrara la ruleta la cual deberá girar y al seleccionar ""Juego Basta"" deberá dar en jugar.
 
 ## Menu de Botones
+el juego consta de 7 botones los cuales son:
+-Sacar Carta.
+-Sacar Letra
+-Iniciar.
+-Reiniciar.
+-Ayuda.
+-Salir.
+-Regresar.
 
 
 ## Funcionalidad
