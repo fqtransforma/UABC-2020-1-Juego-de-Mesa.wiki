@@ -1,0 +1,2 @@
+# Funcionalidad del juego
+El juego de actuacion es basicamente como un juego de mimica, el jugador debera de sacar unacarta, en este caso se genera un numero aleatorio, para seleccionar una carta, son 16 cartas en total, y el jugador debera de actuar lo que la carta diga.
