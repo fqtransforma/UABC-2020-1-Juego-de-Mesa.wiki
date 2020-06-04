@@ -6,7 +6,7 @@ con la deberá mencionar Objetos con las características indicadas por la tarje
 ## Interfaz del juego
 El sub-menu mostrara la ruleta la cual deberá girar y al seleccionar ""caricaturas"" deberá dar en jugar.
 
-(https://user-images.githubusercontent.com/54569464/83688568-7b4ab500-a5a2-11ea-8a9d-98b871e7bd80.png)
+
 
 ## Menú de Botones
 -9 botones los cuales al azar desplegara una tarjeta con las indicaciones a seguir.   
