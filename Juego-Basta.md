@@ -24,7 +24,11 @@ El juego consta de 7 botones los cuales son:
 El juego consta de una sola clase:  
   
 * Juego basta:En esta clase se desarrolla todas las funcionalidades del juego desde la interfaz gráfica, hasta las reglas que contiene la misma clase, contamos con 10 JPANEL que contienen los botones que en su nombre indica la ubicacion de cada uno de ellos, el tiempo, y otros objetos que se observan en la interfaz.  
-Las acciones son mediante ActionPerformed donde se invocan distintos metodos principales:  
+Las acciones son mediante ActionPerformed donde se invocan distintos metodos principales: 
+   
 -Regresar: Solo se utiliza un dispose que limpia la venta y manda a llamar el runner de la ruleta para que el usuario siga jugando.  
 -Salir: Finaliza la ejecución de la máquina virtual Java con System.exit
--Ayuda: 
+-Ayuda: Muestra un solamente un cuadro de dialogo
+-Iniciar: Comprueba con if si el usuario ha dado clic anteriormente a las tarjetas de letras y tema con una bandera para comprobar y ejecutar el juego, si la bandera aun no se ha encendido mostrara un cuadro dialogo, en caso contrario se habilita la caja de texto para que el usuario comience e escribir.
+-Reiniciar: Llama metodo reiniciar donde solo cambia valores de bandera y repaint en labels.
+-Sacar:
