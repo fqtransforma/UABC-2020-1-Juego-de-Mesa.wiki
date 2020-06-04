@@ -4,7 +4,7 @@ Se juega como el juego normal de “Basta” ,donde una de las tarjetas indicara
 
 
 ## Interfaz del juego 
-el juego consta de 7 botones los cuales son:
+El juego consta de 7 botones los cuales son:
 
 -Sacar Carta: Indica el tema a escribir.  
 -Sacar Letra: Indica la letra con la que inicien las palabras del tema sacado anteriormente.
@@ -12,7 +12,7 @@ el juego consta de 7 botones los cuales son:
 -Reiniciar: Reinicia el juego.    
 -Ayuda: Despliega un mensaje donde contiene la funcionalidad de cada apartado de la interfaz.  
 -Salir: Cierra el programa.     
--Regresar: Regresa al usuario al menu de la ruleta.  
+-Regresar: Regresa al usuario al menu de la ruleta.    
  ![102261463_198527051285349_6590784734853332992_n](https://user-images.githubusercontent.com/54755124/83713785-e5348000-a5dd-11ea-92a3-7a760b095204.png)
         
 
