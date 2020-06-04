@@ -20,5 +20,7 @@ el juego consta de 7 botones los cuales son:
 
 
 
-## Funcionalidad
-
+## Funcionalidad del codigo 
+El juego consta de una sola clase:  
+  
+* Juego basta:
