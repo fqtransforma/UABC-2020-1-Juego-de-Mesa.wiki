@@ -9,7 +9,7 @@ El juego de la ruleta consta solo de 4 botones, la funcionalidad de cada uno de 
   
 -Jugar: Muestra al usuario 
 
-![](101664508_275977973602435_1630110740767571968_n](https://user-images.githubusercontent.com/54569464/83718222-7bba6e80-a5e9-11ea-95b4-c2bd75010d8c.png)
+![101664508_275977973602435_1630110740767571968_n](https://user-images.githubusercontent.com/54569464/83718222-7bba6e80-a5e9-11ea-95b4-c2bd75010d8c.png)
 
 
 ## Funcionalidad del codigo
