@@ -7,7 +7,10 @@ Cada acción de la ruleta contiene un set de tarjetas con la indicación a reali
 ## Interfaz
 El juego de la ruleta consta solo de 4 botones, la funcionalidad de cada uno de ellos es:  
   
--Jugar: Muestra al usuario 
+-Girar la ruleta: Muestra una animacion de como gira la ruleta, y al azar la flecha indica una actividad a realizar.  
+-Jugar: Inicia el juego que la flecha indica.  
+-Ayuda:  Desplega un mensaje que asiste al usuario con dudas respecto a la jugabilidad.  
+-Salir: Cierra la pantalla del juego y muestra la interfaz del menu principal.  
 
 ![101664508_275977973602435_1630110740767571968_n](https://user-images.githubusercontent.com/54569464/83718222-7bba6e80-a5e9-11ea-95b4-c2bd75010d8c.png)
 
