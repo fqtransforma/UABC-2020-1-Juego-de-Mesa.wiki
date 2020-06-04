@@ -10,7 +10,7 @@ el juego consta de 7 botones los cuales son:
 -Sacar Letra: Indica la letra con la que inicien las palabras     
 -Iniciar: inicia el conteo limite a escribir.     
 -Reiniciar: Reinicia el juego.    
--Ayuda: muestra una ayuda para ayudar al usuario.     
+-Ayuda: muestra una ayuda  al usuario.     
 -Salir.     
 -Regresar.    
 
