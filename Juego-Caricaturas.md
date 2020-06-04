@@ -1,4 +1,4 @@
-![(https://user-images.githubusercontent.com/54569464/83688568-7b4ab500-a5a2-11ea-8a9d-98b871e7bd80.png)]((https://user-images.githubusercontent.com/54569464/83688568-7b4ab500-a5a2-11ea-8a9d-98b871e7bd80.png))# Caricaturas
+###Caricaturas
 ## Objetivo del juego
 El niño o tallerista seleccionara una tarjeta con la cual seguirá la canción ""Caricaturas Presenta Nombres de.....""
 con la deberá mencionar Objetos con las características indicadas por la tarjeta.
