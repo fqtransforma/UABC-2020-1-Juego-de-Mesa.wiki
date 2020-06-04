@@ -8,3 +8,6 @@ Cada acción de la ruleta contiene un set de tarjetas con la indicación a reali
 
 
 ![](https://user-images.githubusercontent.com/54569464/83717252-1feee600-a5e7-11ea-83ee-e226e8514f96.png)
+
+
+## Funcionalidad del codigo
