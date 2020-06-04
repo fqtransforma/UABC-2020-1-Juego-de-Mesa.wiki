@@ -30,6 +30,6 @@ Las acciones son mediante ActionPerformed donde se invocan distintos metodos pri
 -Ayuda: Muestra un solamente un cuadro de dialogo.    
 -Iniciar: Comprueba con if si el usuario ha dado clic anteriormente a las tarjetas de letras y tema con una bandera para comprobar y ejecutar el juego, si la bandera aun no se ha encendido mostrara un cuadro dialogo, en caso contrario se habilita la caja de texto para que el usuario comience a escribir.    
 -Reiniciar: Llama metodo reiniciar donde solo cambia valores de bandera y repaint en labels.  
--Sacar: Muestra con la imagen mediante una cadena de string donde la posición es llamada de manera random con un numero la ruta de donde se encuentra la imagen. 
+-Sacar: Muestra con la imagen mediante una cadena de string donde la posición es llamada de manera random con un numero la ruta de donde se encuentra la imagen.   
 -Letra: Muestra con la imagen mediante una cadena de string donde la posición es llamada de manera random con un numero la ruta de donde se encuentra la imagen.  
 
