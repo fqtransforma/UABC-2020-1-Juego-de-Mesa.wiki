@@ -16,7 +16,7 @@ El juego de la ruleta consta solo de 4 botones, la funcionalidad de cada uno de 
 
 
 ## Funcionalidad del codigo
--RuletaGui: consta de distintos botones y un constructor.  
+-RuletaGui:extendes Jframe y consta de distintos botones y un constructor con sus respectivos actionListener,cada submetodo(boton) contiene un Switch Case para su funcionalidad.  
 -*sub-Menu de Botones:   
 --*Salir:  sale del juego devolviendo al menú se selección.    
 --*Girar Ruleta: da inicio al gif de ruleta para selecciona el juego.     
