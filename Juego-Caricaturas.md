@@ -14,9 +14,9 @@ con la deberá mencionar Objetos con las características indicadas por la tarje
 Este submenú consta de  clases las cuales son:
 * clases individuales: Estas clase contiene las características de la carta("tamaño,descripción,etc.").
 
-* Tarjetas: esta clase contiene el menu de las cartas generada.
+* Tarjetas: esta clase contiene el menú de las cartas generada.
  
-* juego: Esta clase es extendida de JFrame es la clase principal de caricaturas, esta clase manda a llamar "tarjetas", genera un numero aleatorio del 0 al 8 , en via el nuemro como parametro a "tarjetas" y despliega la carta dependiendo el numero.
+* juego: Esta clase es extendida de JFrame es la clase principal de caricaturas, esta clase manda a llamar "tarjetas", genera un numero aleatorio del 0 al 8 , envía el numero como parámetro a "tarjetas" y despliega la carta dependiendo el numero.
 
    
 
