@@ -16,9 +16,10 @@ El juego de la ruleta consta solo de 4 botones, la funcionalidad de cada uno de 
 
 
 ## Funcionalidad del codigo
--RuletaGui: consta de distintos botones y un constructor.
--* Menu de Botones:
---*Salir:  sale del juego devolviendo al menú se selección.
---*Girar Ruleta: da inicio al gif de ruleta para selecciona el juego.
---*Jugar: inicia el juego seleccionado.
+-RuletaGui: consta de distintos botones y un constructor.  
+-*sub-Menu de Botones:   
+--*Salir:  sale del juego devolviendo al menú se selección.    
+--*Girar Ruleta: da inicio al gif de ruleta para selecciona el juego.     
+--*Jugar: inicia el juego seleccionado.     
 --* Ayuda: despliega un mensaje para guiar al usuario.
+    
