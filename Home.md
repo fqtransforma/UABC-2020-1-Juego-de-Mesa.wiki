@@ -14,7 +14,6 @@ En colaboración con Fundación queTransforma Presenta:
 Dentro de este repositorio encontrarás una recopilación de los siguientes juegos:
 
 * [[Juego de la Ruleta ]]
-* [[Residuos en los botes]]
 * [[Serpientes y Escaleras]]
 * [[Pon los Residuos en los botes]]
 * [[EcoTwister]]
