@@ -13,10 +13,8 @@ El juego consta de 7 botones los cuales son:
 -Ayuda: Despliega un mensaje donde contiene la funcionalidad de cada apartado de la interfaz.    
 -Salir: Cierra el programa.     
 -Regresar: Regresa al usuario al menu de la ruleta.    
- ![102261463_198527051285349_6590784734853332992_n](https://user-images.githubusercontent.com/54755124/83713785-e5348000-a5dd-11ea-92a3-7a760b095204.png)
-        
-
-![101841538_673858596793994_460170531329540096_n](https://user-images.githubusercontent.com/54755124/83713822-0006f480-a5de-11ea-8f86-bd932b2510cf.png)     
+![102329373_210608829921030_587871850743231638_n](https://user-images.githubusercontent.com/54755124/83976262-c5d37680-a8ad-11ea-963f-5d72ab7b1943.png)
+   
 
 
 
