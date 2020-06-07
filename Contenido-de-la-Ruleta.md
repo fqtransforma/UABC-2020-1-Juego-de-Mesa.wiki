@@ -12,7 +12,8 @@ El juego de la ruleta consta solo de 4 botones, la funcionalidad de cada uno de 
 -Ayuda:  Desplega un mensaje que asiste al usuario con dudas respecto a la jugabilidad.  
 -Salir: Cierra la pantalla del juego y muestra la interfaz del menu principal.  
 
-![101664508_275977973602435_1630110740767571968_n](https://user-images.githubusercontent.com/54569464/83718222-7bba6e80-a5e9-11ea-95b4-c2bd75010d8c.png)
+![102380604_348017592849296_3029429916658733427_n](https://user-images.githubusercontent.com/54755124/83976230-9c1a4f80-a8ad-11ea-96be-9579990a2285.png)
+
 
 
 ## Funcionalidad del codigo
