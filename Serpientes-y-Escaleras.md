@@ -116,3 +116,4 @@ cuando no los estás utilizando.
 - Compras botellas de plástico en vez de usar un termo
 diariamente.
 
+# Capturas del juego:
