@@ -61,5 +61,37 @@ Botón Controles: Breve introducción de como manipular los personajes.
 Scroll: Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
 
+#Eco-Mensajes:
 
+Positivos:
+Aprovechar el sol para secar tus prendas.
+
+Usas bolsas de tela en el supermercado.
+
+Reduces, reutilizar y/o reciclar tus residuos.
+
+Separas los residuos en tu casa.
+
+Sacas a pasear a tu mascota.
+
+Usas más la bicicleta que un auto propio.
+
+Reciclas tus residuos orgánicos haciendo composta.
+
+Negativos:
+Usas artículos desechables.
+
+Dejas la llave abierta.
+
+Tiras basura en la calle.
+
+Dejas la regadera abierta.
+
+Lavar el automóvil con manguera.
+
+Dejar conectados aparatos electrodomésticos aún
+cuando no los estás utilizando.
+
+Compras botellas de plástico en vez de usar un termo
+diariamente.
 
