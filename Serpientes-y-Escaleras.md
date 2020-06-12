@@ -78,6 +78,13 @@ Breve introducción de como manipular los personajes.
 Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
 
+ ![Captura3](https://github.com/AngelEspinoza22/Images/blob/master/Captura3.PNG)
+
+
+ ![Captura4](https://github.com/AngelEspinoza22/Images/blob/master/Captura4.PNG)
+
+
+
 # Eco-Mensajes:
 
 #### **Positivos:**
@@ -94,7 +101,7 @@ Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
 - Usas más la bicicleta que un auto propio.
 
-- Reciclas tus residuos orgánicos haciendo composta.
+- Coma frutas y verduras.
 
 #### **Negativos:**
 
@@ -114,11 +121,4 @@ cuando no los estás utilizando.
 - Compras botellas de plástico en vez de usar un termo
 diariamente.
 
-# Capturas del juego:
- ![Captura1](https://github.com/AngelEspinoza22/Images/blob/master/Captura1.PNG)
-
- ![Captura2](https://github.com/AngelEspinoza22/Images/blob/master/Captura2.PNG)
-
- ![Captura3](https://github.com/AngelEspinoza22/Images/blob/master/Captura3.PNG)
-
- ![Captura4](https://github.com/AngelEspinoza22/Images/blob/master/Captura4.PNG)
+![Captura2](https://github.com/AngelEspinoza22/Images/blob/master/Captura2.PNG)
