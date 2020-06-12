@@ -57,7 +57,7 @@ Si el jugador cae en una Eco-Acción Negativa baja Serpiente.
 
 # Interfaz:
 
-Cuenta con 4 Botones:
+Cuenta con 4 Botones y 1 Scroll:
 
 **Botón 1:** 
 
