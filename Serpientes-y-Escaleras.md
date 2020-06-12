@@ -115,3 +115,4 @@ cuando no los estás utilizando.
 diariamente.
 
 # Capturas del juego:
+ ![Captura1](https://github.com/AngelEspinoza22/Images/blob/master/Captura1.PNG)
