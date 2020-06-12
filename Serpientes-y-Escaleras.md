@@ -3,11 +3,11 @@ Descripción del juego de Serpientes Y Escaleras
 
 # Integrantes:
 
-## Haolin Hong Liang
+### Haolin Hong Liang
 
-## Jimenez Bustillos Ángel
+### Jimenez Bustillos Ángel
 
-## Espinoza Andrade Angel Fernando
+### Espinoza Andrade Angel Fernando
 
 
 # Serpientes & Escaleras
