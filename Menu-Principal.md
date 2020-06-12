@@ -5,6 +5,7 @@
 <p align="justify">El Objetivo de este modulo del proyecto es integrar cada una de las partes del mismo y dar una interfaz al usuario para abrir cada uno de los mini juegos de una forma cómoda e inmersiva</p>
 
 <h2>Controles</h2>
+<p>Este modulo del juego se controla utilizando solamente el teclado</p>
 <h3> Movimiento </h3>
 <img src="https://i.ibb.co/jRdCpNb/Controles.png">
 <p align="justify"> Los controles del menú son bastante simples con las teclas W,A,S,D mueves tu personaje hacia arriba, derecha, abajo, izquierda respectivamente.</p>
