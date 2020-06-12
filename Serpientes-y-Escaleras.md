@@ -63,7 +63,7 @@ Cuenta con 4 Botones:
 
 Jugador 1: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
 
-**Botón 2: **
+**Botón 2:**
 
 Jugador 2: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
 
@@ -71,11 +71,11 @@ Jugador 2: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
 
 breve introducción de las reglas del juego.
 
-**Botón Controles: **
+**Botón Controles:**
 
 Breve introducción de como manipular los personajes.
 
-**Scroll: **
+**Scroll:**
 
 Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
