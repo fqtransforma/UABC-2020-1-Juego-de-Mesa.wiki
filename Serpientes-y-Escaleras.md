@@ -74,35 +74,35 @@ Scroll: Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
 ## **Positivos:**
 
-Aprovechar el sol para secar tus prendas.
+*.- Aprovechar el sol para secar tus prendas.
 
-Usas bolsas de tela en el supermercado.
+*.- Usas bolsas de tela en el supermercado.
 
-Reduces, reutilizar y/o reciclar tus residuos.
+*.- Reduces, reutilizar y/o reciclar tus residuos.
 
-Separas los residuos en tu casa.
+*.- Separas los residuos en tu casa.
 
-Sacas a pasear a tu mascota.
+*.- Sacas a pasear a tu mascota.
 
-Usas más la bicicleta que un auto propio.
+*.- Usas más la bicicleta que un auto propio.
 
-Reciclas tus residuos orgánicos haciendo composta.
+*.- Reciclas tus residuos orgánicos haciendo composta.
 
 ## **Negativos:**
 
-Usas artículos desechables.
+*.- Usas artículos desechables.
 
-Dejas la llave abierta.
+*.- Dejas la llave abierta.
 
-Tiras basura en la calle.
+*.- Tiras basura en la calle.
 
-Dejas la regadera abierta.
+*.- Dejas la regadera abierta.
 
-Lavar el automóvil con manguera.
+*.- Lavar el automóvil con manguera.
 
-Dejar conectados aparatos electrodomésticos aún
+*.- Dejar conectados aparatos electrodomésticos aún
 cuando no los estás utilizando.
 
-Compras botellas de plástico en vez de usar un termo
+*.- Compras botellas de plástico en vez de usar un termo
 diariamente.
 
