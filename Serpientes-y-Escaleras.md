@@ -10,7 +10,7 @@ Descripción del juego de Serpientes Y Escaleras
 ## Espinoza Andrade Angel Fernando
 
 
-### Serpientes & Escaleras
+# ### Serpientes & Escaleras
 
 # Introducción:
 Serpientes y escaleras es un antiguo juego de tablero.​ Se juega entre dos o más personas en un tablero numerado y dividido en casilleros, que posee además un número determinado de serpientes y escaleras que conectan, cada una, dos casilleros numerados.​ El movimiento se determina en la actualidad valores están comprendidos entre 1 y 6, o por medio de un dado.
