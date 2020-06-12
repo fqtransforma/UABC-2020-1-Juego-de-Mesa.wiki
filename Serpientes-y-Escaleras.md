@@ -72,7 +72,7 @@ Scroll: Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
 # Eco-Mensajes:
 
-## **Positivos:**
+#### **Positivos:**
 
 *.- Aprovechar el sol para secar tus prendas.
 
@@ -88,7 +88,7 @@ Scroll: Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
 *.- Reciclas tus residuos orgánicos haciendo composta.
 
-## **Negativos:**
+#### **Negativos:**
 
 *.- Usas artículos desechables.
 
