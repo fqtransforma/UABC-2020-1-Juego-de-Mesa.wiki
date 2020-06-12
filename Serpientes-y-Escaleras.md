@@ -44,7 +44,9 @@ Jugador 2 "Morado" :
  "5. Se debe llegar al casilla final con el puntaje justo, si no es el caso, retrocede la cantidad que sobrepasó la meta.
 
 # Interfaz:
+
 Cuenta con 4 Botones:
+
 Botón 1: Jugador 1: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
 
 Botón 2: Jugador 2: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
