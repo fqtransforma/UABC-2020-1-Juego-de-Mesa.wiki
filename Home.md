@@ -1,7 +1,7 @@
 # BIENVENIDO al repositorio      
 ## UABC-2020-1-Juego-de-Mesa wiki!
 
-![](https://drive.google.com/file/d/1rGmNadNP-Jw_JOEMSFE-Hstd0qsWBxGX/view?usp=sharing)
+
 ![Colaboradores](https://i.ibb.co/WcqMxyc/104202206-881901098973751-8729329634176749709-n.png)
 
 <br>Dentro de este repositorio encontrarás una recopilación de los siguientes juegos:
