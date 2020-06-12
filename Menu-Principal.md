@@ -1,6 +1,9 @@
 # **Menu Principal**
 ![Screen1](https://i.ibb.co/p3KwXRT/Menu-Principal1.png)
 
+<h2>Objetivo</h2>
+<p align="justify">El Objetivo de este modulo del proyecto es integrar cada una de las partes del mismo y dar una interfaz al usuario para abrir cada uno de los mini juegos de una forma cómoda e inmersiva</p>
+
 <h2>Controles</h2>
 <h3> Movimiento </h3>
 <img src="https://i.ibb.co/jRdCpNb/Controles.png">
