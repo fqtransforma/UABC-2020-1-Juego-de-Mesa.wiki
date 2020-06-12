@@ -63,7 +63,7 @@ Scroll: Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
 # Eco-Mensajes:
 
-## Positivos:
+## **Positivos:**
 
 Aprovechar el sol para secar tus prendas.
 
@@ -79,7 +79,7 @@ Usas más la bicicleta que un auto propio.
 
 Reciclas tus residuos orgánicos haciendo composta.
 
-## Negativos:
+## **Negativos:**
 
 Usas artículos desechables.
 
