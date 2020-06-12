@@ -80,6 +80,7 @@ Usas más la bicicleta que un auto propio.
 Reciclas tus residuos orgánicos haciendo composta.
 
 
+
 Negativos:
 
 Usas artículos desechables.
