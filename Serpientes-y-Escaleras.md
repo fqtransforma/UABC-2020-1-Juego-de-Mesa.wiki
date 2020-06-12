@@ -116,6 +116,9 @@ diariamente.
 
 # Capturas del juego:
  ![Captura1](https://github.com/AngelEspinoza22/Images/blob/master/Captura1.PNG)
+
  ![Captura2](https://github.com/AngelEspinoza22/Images/blob/master/Captura2.PNG)
+
  ![Captura3](https://github.com/AngelEspinoza22/Images/blob/master/Captura3.PNG)
+
  ![Captura4](https://github.com/AngelEspinoza22/Images/blob/master/Captura4.PNG)
