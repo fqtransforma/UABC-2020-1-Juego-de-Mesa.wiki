@@ -1,8 +1,7 @@
 # **Menu Principal**
 ![Screen1](https://i.ibb.co/p3KwXRT/Menu-Principal1.png)
 
-## **Controles**
-
+<h2>Controles</h2>
 <h3> Movimiento </h3>
 <img src="https://i.ibb.co/jRdCpNb/Controles.png">
 <p align="justify"> Los controles del menú son bastante simples con las teclas W,A,S,D mueves tu personaje hacia arriba, derecha, abajo, izquierda respectivamente.</p>
