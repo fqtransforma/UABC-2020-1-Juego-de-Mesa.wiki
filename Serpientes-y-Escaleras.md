@@ -5,9 +5,9 @@ Descripción del juego de Serpientes Y Escaleras
 
 ## Haolin Hong Liang
 
-## Jimenes Bustillos Ángel
+## Jimenez Bustillos Ángel
 
-## Andrade Espinoza Ángel Fernando
+## Espinoza Andrade Angel Fernando
 
 
 ### Serpientes & Escaleras
