@@ -24,7 +24,7 @@ Si el jugador cae en una Eco-Acción Negativa baja Serpiente.
 
 # Controles:
 
-#### Jugador 1 "Naranja" :
+#### *Jugador 1 "Naranja" :*
 
 "Arriba": Flecha de dirección arriba.
 
