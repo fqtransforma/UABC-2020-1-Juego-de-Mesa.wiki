@@ -2,7 +2,7 @@
 ## UABC-2020-1-Juego-de-Mesa wiki!
 
 ![](https://drive.google.com/file/d/1rGmNadNP-Jw_JOEMSFE-Hstd0qsWBxGX/view?usp=sharing)
-
+![Lista de colaboradores](https://ibb.co/khkwH8h)
 Dentro de este repositorio encontrarás una recopilación de los siguientes juegos:
 
 * [[Juego de la Ruleta ]]
