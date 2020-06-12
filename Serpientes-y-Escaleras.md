@@ -61,7 +61,7 @@ Botón Controles: Breve introducción de como manipular los personajes.
 Scroll: Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
 
-#Eco-Mensajes:
+# Eco-Mensajes:
 
 Positivos:
 Aprovechar el sol para secar tus prendas.
