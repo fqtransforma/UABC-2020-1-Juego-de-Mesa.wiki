@@ -45,15 +45,15 @@ Si el jugador cae en una Eco-Acción Negativa baja Serpiente.
 "Abajo": Tecla S.
 
 # Instrucciones:
- "1. Cada jugador lanza por turnos el dado y avanza con su ficha tantas casillas como puntos saque.
+ 1.- Cada jugador lanza por turnos el dado y avanza con su ficha tantas casillas como puntos saque.
  
- "2. Si cae en una casilla situada al pie de las escaleras, avanza hasta el final de la misma.  
+ 2.- Si cae en una casilla situada al pie de las escaleras, avanza hasta el final de la misma.  
  
- "3. Si cae en la casilla ocupada por la cola de la serpiente, retrocede hasta la cabeza.
+ 3.- Si cae en la casilla ocupada por la cola de la serpiente, retrocede hasta la cabeza.
  
- "4. Si va caer en la casilla ocupada por el otro jugador, deben intercambiar las casillas.
+ 4.- Si va caer en la casilla ocupada por el otro jugador, deben intercambiar las casillas.
  
- "5. Se debe llegar al casilla final con el puntaje justo, si no es el caso, retrocede la cantidad que sobrepasó la meta.
+ 5.- Se debe llegar al casilla final con el puntaje justo, si no es el caso, retrocede la cantidad que sobrepasó la meta.
 
 # Interfaz:
 
