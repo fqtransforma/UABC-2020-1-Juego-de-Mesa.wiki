@@ -59,19 +59,24 @@ Si el jugador cae en una Eco-Acción Negativa baja Serpiente.
 
 Cuenta con 4 Botones:
 
-Botón 1: 
+**Botón 1:** 
+
 Jugador 1: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
 
-Botón 2: 
+**Botón 2: **
+
 Jugador 2: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
 
-Botón Reglas: 
+**Botón Reglas:**
+
 breve introducción de las reglas del juego.
 
-Botón Controles: 
+**Botón Controles: **
+
 Breve introducción de como manipular los personajes.
 
-Scroll: 
+**Scroll: **
+
 Visualiza los movimientos a ejecutar y los Eco-Mensajes.
 
 
