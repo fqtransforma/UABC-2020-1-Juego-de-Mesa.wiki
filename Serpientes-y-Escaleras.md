@@ -22,25 +22,12 @@ Si el jugador cae en una Eco-Acción Negativa baja Serpiente.
 
 # Controles:
 
-#### *Jugador 1 "Naranja" :*
+Para comenzar a jugar cada jugador debe presionar el botón que se encuentra en el esquina inferior izquierda que se ilustra como un dado animado,
+una vez presionado el jugador 1 ejecutara sus movimientos automáticamente y al terminar estos el jugador 2 estará listo para presionar el botón.
 
-"Arriba": Flecha de dirección arriba.
+![Capture4](https://github.com/Angel94Jim/Images/blob/master/Capture4.PNG)
 
-"Izquierda": Flecha de dirección izquierda.
 
-"Derecha": Flecha de dirección derecha.
-
-"Abajo": Flecha de dirección abajo.
-
-#### *Jugador 2 "Morado" :*
-
-"Arriba": Tecla W.
-
-"Izquierda": Tecla A.
-
-"Derecha": Tecla D.
-
-"Abajo": Tecla S.
 
 # Instrucciones:
  1. Cada jugador lanza por turnos el dado y avanza con su ficha tantas casillas como puntos saque.
