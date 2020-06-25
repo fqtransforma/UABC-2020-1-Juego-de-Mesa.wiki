@@ -17,8 +17,9 @@ Serpientes y escaleras es un antiguo juego de tablero.​ Se juega entre dos o m
 El objetivo del juego es lograr que la ficha del jugador llegue desde el inicio casillero inferior izquierdo hasta el final casillero superior izquierdo, ayudado por las escaleras y evitando las serpientes. 
 
 # Modo de Juego:
-Si el jugador cae en una Eco-Acción Positiva sube Escalera.
-Si el jugador cae en una Eco-Acción Negativa baja Serpiente.
+- Si el jugador cae en una Eco-Acción Positiva sube Escalera.
+
+- Si el jugador cae en una Eco-Acción Negativa baja Serpiente.
 
 # Controles:
 
