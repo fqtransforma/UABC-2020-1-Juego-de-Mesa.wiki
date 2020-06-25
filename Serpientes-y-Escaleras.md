@@ -26,6 +26,10 @@ El objetivo del juego es lograr que la ficha del jugador llegue desde el inicio 
 
 # Jugadores:
 
+- Jugador 1: Naranja P1.
+
+- Jugador 2: Morado P2.
+
 ![Capture7](https://github.com/Angel94Jim/Images/blob/master/Capture7.PNG)
 
 
