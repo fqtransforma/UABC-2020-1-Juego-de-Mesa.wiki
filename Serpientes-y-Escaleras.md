@@ -21,13 +21,17 @@ El objetivo del juego es lograr que la ficha del jugador llegue desde el inicio 
 
 - Si el jugador cae en una Eco-Acción Negativa baja Serpiente.
 
+# Jugadores:
+
+![Capture7](https://github.com/Angel94Jim/Images/blob/master/Capture7.PNG)
+
+
 # Controles:
 
 Para comenzar a jugar cada jugador debe presionar el botón que se encuentra en el esquina inferior izquierda que se ilustra como un dado animado,
 una vez presionado el jugador 1 ejecutara sus movimientos automáticamente y al terminar estos el jugador 2 estará listo para presionar el botón.
 
 ![Capture4](https://github.com/Angel94Jim/Images/blob/master/Capture4.PNG)
-
 
 
 # Instrucciones:
@@ -41,36 +45,31 @@ una vez presionado el jugador 1 ejecutara sus movimientos automáticamente y al 
  
  5. Se debe llegar al casilla final con el puntaje justo, si no es el caso, retrocede la cantidad que sobrepasó la meta.
 
+![Capture5](https://github.com/Angel94Jim/Images/blob/master/Capture5.PNG)
+
 # Interfaz:
 
-Cuenta con 4 Botones y 1 Scroll:
+Cuenta con 3 Botones y 1 Scroll:
 
-**Botón 1:** 
+**Botón 1 Dado animado:** 
 
-Jugador 1: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
-
-**Botón 2:**
-
-Jugador 2: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
+Dado: Dado Genera Numero Aleatorio 1-6 para generar movimientos.
 
 **Botón Reglas:**
 
-breve introducción de las reglas del juego.
+Reglas: Muestra las reglas del juego y como comenzar a jugar.
 
-**Botón Controles:**
+**Botón Reiniciar:**
 
-Breve introducción de como manipular los personajes.
+Reinicia el juego.
+
+![Capture6](https://github.com/Angel94Jim/Images/blob/master/Capture6.PNG)
 
 **Scroll:**
 
-Visualiza los movimientos a ejecutar y los Eco-Mensajes.
+Visualiza los movimientos que se están ejecutando y los Eco-Mensajes.
 
-
- ![Captura3](https://github.com/AngelEspinoza22/Images/blob/master/Captura3.PNG)
-
-
- ![Captura4](https://github.com/AngelEspinoza22/Images/blob/master/Captura4.PNG)
-
+![Capture1](https://github.com/Angel94Jim/Images/blob/master/Capture1.PNG)
 
 
 # Eco-Mensajes:
@@ -109,4 +108,4 @@ cuando no los estás utilizando.
 - Compras botellas de plástico en vez de usar un termo
 diariamente.
 
-![Captura2](https://github.com/AngelEspinoza22/Images/blob/master/Captura2.PNG)
+
