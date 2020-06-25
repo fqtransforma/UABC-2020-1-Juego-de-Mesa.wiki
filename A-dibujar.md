@@ -1,5 +1,23 @@
-La programacion del juego de a dibujar data de 2 clases, Swing Paint
+A Dibujar
+Creada mediante 2 clases.
 
-Swing paint lo que hace es la creacion del canvas para la seccion de dibujo la cual llama la seccion de colores, el marco junto a los vectores.
+  * SwingPaint:
+    Esta clase se utiliza para la creacion de los botones y las acciones de los mismos.
+    Se crea el "Frame" principal donde se pinta libremente en el recuadro.
+    Se crea controles para aplicar colores y limpiar el recuadro para reutilizacion.
+    Creacion de "eventos" para la utilizacion y plasmon de las cartas con las imagenes a pintar.
+    Orden de dicho frame con su minimenu.
+ 
+ * DGame:
+   Adquiere las extensiones para la utilizacion de los graficos 2D.
+   Se llama a la imagen(mosaico blanco) donde se va a dibujar.
+   Mecanicas donde se acciona y escucha a los eventos del Mouse.
+   Creacion,Analisis y limpia del area de dibujo.
+   Aplicacion de los colores.
 
-Las cartas estan seccionadas en una sola clase la cual llama las 29 tarjetas a utilizarse.
+Se importaron las librerias
+javax.swing
+java.awt
+MouseAdapter
+MouseEvent
+MouseMoitionAdapter
