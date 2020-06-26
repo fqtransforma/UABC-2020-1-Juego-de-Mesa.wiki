@@ -79,6 +79,11 @@ Visualiza los movimientos que se están ejecutando y los Eco-Mensajes.
 ![Capture1](https://github.com/Angel94Jim/Images/blob/master/Capture1.PNG)
 
 
+# Serializacion:
+
+El juego crea un archivo de texto donde se guardan todos los movimientos ejecutados en la carpeta de clases: serpientesyescaleras. 
+
+
 # Eco-Mensajes:
 
 #### **Positivos:**
@@ -114,5 +119,14 @@ cuando no los estás utilizando.
 
 - Compras botellas de plástico en vez de usar un termo
 diariamente.
+
+![Capture8](https://github.com/Angel94Jim/Images/blob/master/Capture8.PNG)
+
+# Ganador:
+
+Para presentar el ganador uno de los 2 jugadores tiene que haber logrado llegar al cuadro final #49 primero
+que viene siendo la meta el cual desplegara un mensaje del ganador y se reiniciara el juego.
+
+![Capture9](https://github.com/Angel94Jim/Images/blob/master/Capture8.PNG)
 
 
