@@ -76,7 +76,7 @@ Reinicia el juego.
 
 Visualiza los movimientos que se están ejecutando y los Eco-Mensajes.
 
-![Capture1](https://github.com/Angel94Jim/Images/blob/master/Capture1.PNG)
+![Capture8](https://github.com/Angel94Jim/Images/blob/master/Capture8.PNG)
 
 
 # Serializacion:
@@ -127,6 +127,6 @@ diariamente.
 Para presentar el ganador uno de los 2 jugadores tiene que haber logrado llegar al cuadro final #49 primero
 que viene siendo la meta el cual desplegara un mensaje del ganador y se reiniciara el juego.
 
-![Capture9](https://github.com/Angel94Jim/Images/blob/master/Capture8.PNG)
+![Capture9](https://github.com/Angel94Jim/Images/blob/master/Capture9.PNG)
 
 
