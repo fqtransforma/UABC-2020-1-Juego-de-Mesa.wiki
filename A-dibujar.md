@@ -15,6 +15,13 @@ Creada mediante 2 clases.
    Creacion,Analisis y limpia del area de dibujo.
    Aplicacion de los colores.
 
+ * Carta: La clase carta es solo para generar la carta que contiene lo que se actuara, se crea una nueva interfaz y en esta aparaece la carta, 
+   una vez que se haga click al icono de la carta. Dentro del metodo IniciarComponentes, por medio de if, se genera un numero random de 1 al 29
+   y se crea el label que coniene la imagen. Ademas el metodo Carta inicia la interfaz y llama a el label con la carta. Dentro del metodo show en 
+   la clase SwingPaint se creo el actionListener del boton "jugarBtn", llama al metodo "juego", en este metodo se crea un objeto de la clase Carta
+   y se hace visible.
+
+
 Se importaron las librerias
 javax.swing
 java.awt
